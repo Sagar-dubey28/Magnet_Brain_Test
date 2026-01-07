@@ -10,13 +10,11 @@ To run the server:
 
 Make sure these environment variables are set in `server/.env`:
 
-- `MONGO_URI` — your MongoDB connection string
-- `CLIENT_URL` — e.g. `http://localhost:5173`
-- `STRIPE_SECRET_KEY` — your Stripe test key
+ `MONGO_URI` — your MongoDB connection string
+ `CLIENT_URL` — e.g. `http://localhost:5173`
+ `STRIPE_SECRET_KEY` — your Stripe test key
 
 If something breaks, check the server logs for errors and the `.env` values.
-
-— Me
 
 Frontend (client) run steps:
 
@@ -26,4 +24,4 @@ Frontend (client) run steps:
 
 The client typically runs at `http://localhost:5173` when Vite starts.
 
-— Me
+
